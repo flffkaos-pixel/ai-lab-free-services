@@ -5,8 +5,68 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:23:42 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:16:03 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41910v1/</link>
+      <description>authors: Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun
+</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41910v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41909v1/</link>
+      <description>authors: Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang, Haoxian Zhang
+</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41909v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41908v1/</link>
+      <description>authors: Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang, Li Yi
+</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41908v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>When and Why Muon Wins: A Complexity-Theoretic Separation from SGD</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41906v1/</link>
+      <description>authors: Hongyi Tao, Dingzhi Yu, Difan Zou, Lijun Zhang
+</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41906v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Hodge Spectral Concentration in Simplicial Complex Neural Networks</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41894v1/</link>
+      <description>authors: Iris Liao, Maximilian Krahn, Emre Ulusoy, Lennart Bastian, Tolga Birdal
+</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41894v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41884v1/</link>
+      <description>authors: Nasma Chaoui, Richard Khoury
+</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41884v1/</guid>
+      <category>NLP</category>
+    </item>
     
     <item>
       <title>MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses</title>
@@ -146,66 +206,6 @@
       <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33158v1/</guid>
       <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>PointX: Multi-View Consistent Intrinsics by Querying Surface Points</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33157v1/</link>
-      <description>authors: Miguel Farinha, Sam Sartor, Iliyan Georgiev, Giuseppe Vecchio, Ronald Clark
-</description>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33157v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33153v1/</link>
-      <description>authors: Binfei Ji, Zhiwen Cao, Anqi Yang, Prem Seetharaman, Shuo Yang
-</description>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33153v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>BioLoom: Scaling Biomedical Vision-Language Models by Learning from the Structure of Scientific Articles</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33151v1/</link>
-      <description>authors: Yuwei Yang, Xiaoxiao Sun, Alejandro Lozano, Yuan-Sen Ting, Yuhui Yuan
-</description>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33151v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33148v1/</link>
-      <description>authors: Dawid J. Kopiczko, Tijmen Blankevoort, Yuki M. Asano
-</description>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/25/2611-33148v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/24/2611-31240v1/</link>
-      <description>authors: Seongchan Kim, Soowon Son, Sangoh Kim, Hyunah Ko, Eunbeen Hong
-</description>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/24/2611-31240v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/24/2611-31239v1/</link>
-      <description>authors: Chen Wang, Jiahui Huang, Riccardo de Lutio, Alex Trevithick, Bryan Chu
-</description>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/24/2611-31239v1/</guid>
-      <category>CV</category>
     </item>
     
   </channel>
