@@ -5,8 +5,68 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:00:36 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:38:17 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04362v1/</link>
+      <description>authors: Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun
+</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04362v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04361v1/</link>
+      <description>authors: Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu
+</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04361v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>WAMderer: Spatially Grounded World-Action Model for Coherent Traversals</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04359v1/</link>
+      <description>authors: Siyoon Jin, Dahyun Chung, Deokhwa Kim, Kwonyoung Kim, Seungryong Kim
+</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04359v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Grounded Policy Learning for Computer Use Agents</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04357v1/</link>
+      <description>authors: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin
+</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04357v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04353v1/</link>
+      <description>authors: Hongbo Chen, Zihao Ren
+</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04353v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04322v1/</link>
+      <description>authors: Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh, Jack Ji, Jithin Pradeep
+</description>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04322v1/</guid>
+      <category>NLP</category>
+    </item>
     
     <item>
       <title>MARS: Segment Anything via Correspondence Matching</title>
@@ -146,66 +206,6 @@
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37957v1/</guid>
       <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37956v1/</link>
-      <description>authors: Florian Hahlbohm, Linus Franke, Vladislav Golyanik, Martin Eisemann, Marcus Magnor
-</description>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37956v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37955v1/</link>
-      <description>authors: Anqi Li, Yijia Weng, Yang You, Yining Hong, Leonidas Guibas
-</description>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37955v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37954v1/</link>
-      <description>authors: Jacob Lin, Simon Weber, Ronald Clark
-</description>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37954v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Local Matters: Calibration Requirements in Online Conformal Forecasting</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37953v1/</link>
-      <description>authors: Manush Sanchela, Pritam Anand
-</description>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37953v1/</guid>
-      <category>통계</category>
-    </item>
-    
-    <item>
-      <title>Native Position Reindexing for Sparse Attention</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37952v1/</link>
-      <description>authors: Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che
-</description>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37952v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37948v1/</link>
-      <description>authors: Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu, Xi Chen
-</description>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/11/30/2611-37948v1/</guid>
-      <category>로봇</category>
     </item>
     
   </channel>
