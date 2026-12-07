@@ -5,8 +5,68 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:40:42 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:18:59 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>StereoViT: Stereo Vision Transformer for Robust Robot Manipulation</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07985v1/</link>
+      <description>authors: Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu
+</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07985v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Predicting Final Model Behavior with Function Coordinates is Feasible</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07984v1/</link>
+      <description>authors: George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna, Judy Hoffman
+</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07984v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>AOPSI: Assisted On-Policy Self-Improvement for World Action Models</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07980v1/</link>
+      <description>authors: Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick
+</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07980v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>Manifold-Weighted Neural Networks</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07950v1/</link>
+      <description>authors: Junyu Ren, Lek-Heng Lim
+</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07950v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07921v1/</link>
+      <description>authors: Amartya Hatua
+</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07921v1/</guid>
+      <category>NLP</category>
+    </item>
+    
+    <item>
+      <title>Sparse Autoencoder Features Causally Influence Active-Site Token Predictions</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07896v1/</link>
+      <description>authors: Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost
+</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07896v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>Agentic Geometric Perception</title>
@@ -145,66 +205,6 @@
 </description>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02456v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02454v1/</link>
-      <description>authors: Runyi Yang, Mengjiao Ma, Letian Shi, Deheng Zhang, Kanzhi Wu
-</description>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02454v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02448v1/</link>
-      <description>authors: Ruixiang Zhang
-</description>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02448v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>WASD: Writing Agents Steer Dreams</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02446v1/</link>
-      <description>authors: Xi Lin, Zhixu Li, Wenqian Zhang, Zhenghao Ni, Dayong Fang
-</description>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02446v1/</guid>
-      <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02442v1/</link>
-      <description>authors: Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai
-</description>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02442v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Evaluating Open-Ended Decision-Making with LLM-as-Environment</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02437v1/</link>
-      <description>authors: Caroline Choi, Neil Band, Nick Rui, Sandra Yang, Zeyneb Kaya
-</description>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/03/2612-02437v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41910v1/</link>
-      <description>authors: Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun
-</description>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/02/2611-41910v1/</guid>
       <category>AI/ML</category>
     </item>
     
