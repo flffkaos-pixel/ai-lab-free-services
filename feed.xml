@@ -5,8 +5,68 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 19:36:17 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:38:14 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13701v1/</link>
+      <description>authors: Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick, Shalini De Mello
+</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13701v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13700v1/</link>
+      <description>authors: Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang
+</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13700v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13684v1/</link>
+      <description>authors: Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu
+</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13684v1/</guid>
+      <category>NLP</category>
+    </item>
+    
+    <item>
+      <title>Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13673v1/</link>
+      <description>authors: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13673v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13667v1/</link>
+      <description>authors: Mina Mikhael
+</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13667v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13645v1/</link>
+      <description>authors: Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal
+</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/09/2612-13645v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction</title>
@@ -146,66 +206,6 @@
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06322v1/</guid>
       <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Linear? Representation? Hypothesis?</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06321v1/</link>
-      <description>authors: Benjamin Heinzerling, Kentaro Inui
-</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06321v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06320v1/</link>
-      <description>authors: Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav Golyanik
-</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06320v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Learning to Learn Experiential Knowledge</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06319v1/</link>
-      <description>authors: Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman
-</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06319v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06316v1/</link>
-      <description>authors: Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao
-</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06316v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Sphere Encoders for One-Step Text-to-Image Generation</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06311v1/</link>
-      <description>authors: Ruchit Rawal, Menglin Jia, Kaiyu Yue, Tom Goldstein
-</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06311v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04362v1/</link>
-      <description>authors: Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun
-</description>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/04/2612-04362v1/</guid>
-      <category>로봇</category>
     </item>
     
   </channel>
