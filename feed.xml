@@ -5,8 +5,68 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:38:14 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:56:54 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Let&#39;s Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15491v1/</link>
+      <description>authors: Yunjae Won, Hyeonbin Hwang, Minjoon Seo, Seong Joon Oh
+</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15491v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>StreamJIT: Duplex inference for Timely Proactive Video Interaction</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15490v1/</link>
+      <description>authors: Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu Xu
+</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15490v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Learning to Write Contextualized Visual Memories for Personal AI Agents</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15489v1/</link>
+      <description>authors: Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros
+</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15489v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>On the science of autonomous research and discovery I</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15488v1/</link>
+      <description>authors: Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi
+</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15488v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>RobotArena$\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15479v1/</link>
+      <description>authors: Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, Brian Yang, Yidi Zhang
+</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15479v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>Training LLMs to Guide Research by Studying AI Research Papers</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15445v1/</link>
+      <description>authors: Yuxiao Qu, David Acuna, Jan Kautz, Ruslan Salakhutdinov, Aviral Kumar
+</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/10/2612-15445v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models</title>
@@ -145,66 +205,6 @@
 </description>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07985v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Predicting Final Model Behavior with Function Coordinates is Feasible</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07984v1/</link>
-      <description>authors: George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna, Judy Hoffman
-</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07984v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>AOPSI: Assisted On-Policy Self-Improvement for World Action Models</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07980v1/</link>
-      <description>authors: Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick
-</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07980v1/</guid>
-      <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>Manifold-Weighted Neural Networks</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07950v1/</link>
-      <description>authors: Junyu Ren, Lek-Heng Lim
-</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07950v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07921v1/</link>
-      <description>authors: Amartya Hatua
-</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07921v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>Sparse Autoencoder Features Causally Influence Active-Site Token Predictions</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07896v1/</link>
-      <description>authors: Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost
-</description>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/07/2612-07896v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Agentic Geometric Perception</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06322v1/</link>
-      <description>authors: Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen
-</description>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/05/2612-06322v1/</guid>
       <category>CV</category>
     </item>
     
