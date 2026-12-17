@@ -5,8 +5,58 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:36:55 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:24:58 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-27231v1/</link>
+      <description>authors: Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng
+</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-27231v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Human brain maps shape psychological response profiles in LLMs</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26929v1/</link>
+      <description>authors: Leo Chi U Seak, Veith Weilnhammer, Raymond J. Dolan
+</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26929v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Fast Block Diffusion Training via Multi-Mask Context Sharing</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26899v1/</link>
+      <description>authors: Tengyu Pan, Weilin Zhao, Yutao Sun, Yanghao Li, Jianyong Wang
+</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26899v1/</guid>
+      <category>NLP</category>
+    </item>
+    
+    <item>
+      <title>Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26359v1/</link>
+      <description>authors: Jiří Kubalík, Erik Derner, Naďa Fučelová, Robert Babuška
+</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26359v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26350v1/</link>
+      <description>authors: Wenshuai Yao, Yuannuo Feng, Yizhe Chen, Wenyong Zhou
+</description>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/17/2612-26350v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>ReSight: Agentic Tracking for Referring Video Object Segmentation</title>
@@ -156,56 +206,6 @@
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/14/2612-19030v1/</guid>
       <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/14/2612-19029v1/</link>
-      <description>authors: Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou, Simone Foti, Massimiliano Esposito
-</description>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/14/2612-19029v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/14/2612-19027v1/</link>
-      <description>authors: Jenny Kunz
-</description>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/14/2612-19027v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/14/2612-18963v1/</link>
-      <description>authors: Sanjay Raghavendra, Zefang Liu, Kushal Chawla, Sangwoo Cho, Shi-Xiong Zhang
-</description>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/14/2612-18963v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/11/2612-17347v1/</link>
-      <description>authors: Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel
-</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/11/2612-17347v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Code as Pixels: Language Model Programs for Better Image Diffusion</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/11/2612-17346v1/</link>
-      <description>authors: Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui
-</description>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/11/2612-17346v1/</guid>
-      <category>CV</category>
     </item>
     
   </channel>
