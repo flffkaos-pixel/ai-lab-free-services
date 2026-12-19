@@ -5,8 +5,58 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:50:49 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:42:09 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>AMoMo: The Future as a Query for World Motion Models</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29449v1/</link>
+      <description>authors: Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen
+</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29449v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29448v1/</link>
+      <description>authors: Connor Dunlop, Pinar Yanardag
+</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29448v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29447v1/</link>
+      <description>authors: Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan
+</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29447v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29444v1/</link>
+      <description>authors: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan
+</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29444v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Joint Discrete Diffusion</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29437v1/</link>
+      <description>authors: Andreas Bjerregaard, Ole Winther
+</description>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/19/2612-29437v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>Stability of deep test-time-training memories: divergence and silent collapse</title>
@@ -156,56 +206,6 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25139v1/</guid>
       <category>CV</category>
-    </item>
-    
-    <item>
-      <title>The Case for Machine Cognition</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25135v1/</link>
-      <description>authors: Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz, Xiangjue Dong, Karolina Drożdż
-</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25135v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25133v1/</link>
-      <description>authors: Benjamin Huth, Daniel Murnane
-</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25133v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-22962v1/</link>
-      <description>authors: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao, Koushil Sreenath
-</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-22962v1/</guid>
-      <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-22960v1/</link>
-      <description>authors: Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
-</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-22960v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-22959v1/</link>
-      <description>authors: Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu
-</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-22959v1/</guid>
-      <category>로봇</category>
     </item>
     
   </channel>
