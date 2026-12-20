@@ -5,8 +5,28 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 13:42:09 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:27:39 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>On Post-Hoc Dimensionality Reduction of Text Embeddings</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/20/2612-29450v1/</link>
+      <description>authors: Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber, Bill Psomas, Simon Clematide
+</description>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/20/2612-29450v1/</guid>
+      <category>NLP</category>
+    </item>
+    
+    <item>
+      <title>MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/20/2612-29441v1/</link>
+      <description>authors: Yiwei Lyu, Stefano Ambrogio, Ziyun Li, Anxhelo Diko, Honglak Lee
+</description>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/20/2612-29441v1/</guid>
+      <category>CV</category>
+    </item>
     
     <item>
       <title>AMoMo: The Future as a Query for World Motion Models</title>
@@ -186,26 +206,6 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25144v1/</guid>
       <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25141v1/</link>
-      <description>authors: Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel
-</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25141v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25139v1/</link>
-      <description>authors: Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek
-</description>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/16/2612-25139v1/</guid>
-      <category>CV</category>
     </item>
     
   </channel>
