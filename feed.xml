@@ -5,8 +5,28 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 14:36:59 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:38:20 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39769v1/</link>
+      <description>authors: Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang
+</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39769v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39766v1/</link>
+      <description>authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang
+</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39766v1/</guid>
+      <category>NLP</category>
+    </item>
     
     <item>
       <title>ConvNets Beat Transformers in Parameter-Matched Looped Vision Models</title>
@@ -186,26 +206,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31170v1/</guid>
       <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Emerging new metrics to link Optical Quality and Computer Vision Performance</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31153v1/</link>
-      <description>authors: Alexander Braun
-</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31153v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Villanova-2B: European Open Multilingual and Multimodal Language Models</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31152v1/</link>
-      <description>authors: Stefano Simonazzi, Kamyar Zeinalipour, Matteo Gabburo, Daniela Baiamonte, Elena Fano
-</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31152v1/</guid>
-      <category>NLP</category>
     </item>
     
   </channel>
