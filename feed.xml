@@ -5,8 +5,88 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:38:20 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:28:02 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41457v1/</link>
+      <description>authors: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41457v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41456v1/</link>
+      <description>authors: Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41456v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41450v1/</link>
+      <description>authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41450v1/</guid>
+      <category>NLP</category>
+    </item>
+    
+    <item>
+      <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41432v1/</link>
+      <description>authors: Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41432v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Distance based feature selection for microRNA-cancer classification</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41404v1/</link>
+      <description>authors: Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn, Johan de Rooij, Katharina Proksch
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41404v1/</guid>
+      <category>통계</category>
+    </item>
+    
+    <item>
+      <title>Improved Analysis of Stein Variational Gradient Descent</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41400v1/</link>
+      <description>authors: Zijian Liu, Soumyadip Ghosh, Yingdong Lu, Tomasz Nowicki
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41400v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41331v1/</link>
+      <description>authors: Yuanshuai Li, Yuping Yan, Yunqi Zhao, Jiaqi Cheng, Bingxun Guo
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41331v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-40806v1/</link>
+      <description>authors: Guilong Li, Qionghua Liao, Yihong Tang, Junlin He, Binyu Yang
+</description>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-40806v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</title>
@@ -125,86 +205,6 @@
 </description>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34257v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>GPDNet: Bidirectional Joint-Muscle Alignment via Discrete Global Priors and Prior-Guided Residualization</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34254v1/</link>
-      <description>authors: Tengwei Li, Pengfei Ren, Chu Tang, Zhou Xue
-</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34254v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34253v1/</link>
-      <description>authors: Seonho An, Min-Soo Kim
-</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34253v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>A Recursive Self-Improving Harness for Training-Free Generalist Navigation</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34244v1/</link>
-      <description>authors: Zeyu Jiang, Yufei Zhang, Changqing Zhou, Changhao Chen
-</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34244v1/</guid>
-      <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>A Graded Delegation Architecture for Agentic Commerce</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-31368v1/</link>
-      <description>authors: Chi-Jen Wu, Yun-Chien Lin, Ying-Hsin Lu, Yi-Hsuan Wang
-</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-31368v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Walking and Running on Yielding and Fluidizing Ground</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31180v1/</link>
-      <description>authors: Feifei Qian, Tingnan Zhang, Chen Li, Pierangelo Masarati, Aaron M. Hoover
-</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31180v1/</guid>
-      <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Judgment</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31173v1/</link>
-      <description>authors: Dingyang Lin, Chenglong Wang, Yingfeng Luo, Tong Xiao, Jingbo Zhu
-</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31173v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31172v1/</link>
-      <description>authors: K. Bhargavi, Muralidhar Kurni
-</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31172v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Easy Scaling with Batched Transformers</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31170v1/</link>
-      <description>authors: Yuhang Zhou, Jianyu Wang, Xiangjun Fan, Chong Wang
-</description>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/21/2612-31170v1/</guid>
       <category>AI/ML</category>
     </item>
     
