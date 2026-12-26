@@ -5,8 +5,38 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 14:28:02 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:20:57 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>WorldShop: Training-Free Scene Editing for Interactive World Models</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41455v1/</link>
+      <description>authors: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
+</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41455v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41454v1/</link>
+      <description>authors: Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo
+</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41454v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41428v1/</link>
+      <description>authors: Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi
+</description>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41428v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</title>
@@ -176,36 +206,6 @@
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37656v1/</guid>
       <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37199v1/</link>
-      <description>authors: AX Future Technology Institute
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37199v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34262v1/</link>
-      <description>authors: Zi-Ao Ma, Liyan Liu, Zhijing Wu, Xiaohan Yu, Lang Mei
-</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34262v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34257v1/</link>
-      <description>authors: Haoxiang Ren, Yifei Sheng, Haonan Wang, Runjie Xu, Nan Tang
-</description>
-      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/22/2612-34257v1/</guid>
-      <category>AI/ML</category>
     </item>
     
   </channel>
