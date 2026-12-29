@@ -5,8 +5,78 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:30:22 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:43:31 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44163v1/</link>
+      <description>authors: Chongyi Wang, Jiarui Zhu, Changyu Liu, Hao Zhou, Jianshan Yang
+</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44163v1/</guid>
+      <category>NLP</category>
+    </item>
+    
+    <item>
+      <title>Oracle-Efficient First-Order Regret Bounds for General Agnostic Contextual Bandits</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44162v1/</link>
+      <description>authors: Teodor V. Marinov
+</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44162v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>The Malice Floor: Robots Do Not Need to Be Cheaper Than You</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44159v1/</link>
+      <description>authors: Yixi Liu, Haoyu Gao
+</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44159v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Real-Time Action Chunking for Relative-Action Robot Policies</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44153v1/</link>
+      <description>authors: Anlan Yu, Zaishu Chen, Shanshan Wang, Zhiqing Hong, Peili Song
+</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44153v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44151v1/</link>
+      <description>authors: Zhengjun Huang, Zhoujin Tian, Junle Chen, Yongqi Li, Yao Tian
+</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44151v1/</guid>
+      <category>NLP</category>
+    </item>
+    
+    <item>
+      <title>LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44141v1/</link>
+      <description>authors: Liang Chen, Jiahui Ning, Xun Jiang, Yi Bin, Pengpeng Zeng
+</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44141v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44131v1/</link>
+      <description>authors: Jinlin Wu, Julien Quarez, Haotian Zheng, Rui Tang, Wei Pan
+</description>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/29/2612-44131v1/</guid>
+      <category>CV</category>
+    </item>
     
     <item>
       <title>WorldShop: Training-Free Scene Editing for Interactive World Models</title>
@@ -135,76 +205,6 @@
 </description>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39766v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>ConvNets Beat Transformers in Parameter-Matched Looped Vision Models</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37755v1/</link>
-      <description>authors: Chaohao Yang, Jin Hong Moon, Anand Bhattad
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37755v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37754v1/</link>
-      <description>authors: Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim, Hyunsoo Cha
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37754v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37744v1/</link>
-      <description>authors: Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37744v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Ordered Action Transport for Generative Robot Policies</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37738v1/</link>
-      <description>authors: Guanting Ye, Wenhao Yu, Fangchuan Wang, Jiahao Li, Haohan Geng
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37738v1/</guid>
-      <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>Is Holm Correction the New &quot;Delve&quot;? Tracing AI Influence on Research Design in ICLR Submissions</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37726v1/</link>
-      <description>authors: Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, Michael Muthukrishna
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37726v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37718v1/</link>
-      <description>authors: Mehrdad Mohammadi, Douglas G. Simpson
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37718v1/</guid>
-      <category>통계</category>
-    </item>
-    
-    <item>
-      <title>Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37656v1/</link>
-      <description>authors: Dylan Bouchard, Huiwen Hu
-</description>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/23/2612-37656v1/</guid>
       <category>NLP</category>
     </item>
     
