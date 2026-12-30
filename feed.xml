@@ -5,8 +5,68 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:43:31 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:50:25 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Bridging Perceptual and Analytic Dynamics via Function Alignment</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47187v1/</link>
+      <description>authors: Yuxuan Wu, Gus Xia
+</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47187v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Toner: Improving Muon and AdamW with Input Geometry</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47176v1/</link>
+      <description>authors: Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang, Zhiyuan Li
+</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47176v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47174v1/</link>
+      <description>authors: Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis
+</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47174v1/</guid>
+      <category>로봇</category>
+    </item>
+    
+    <item>
+      <title>Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47095v1/</link>
+      <description>authors: Debarghya Nandi, Trishit Mukherjee, Kunal N. Chaudhury
+</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47095v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47094v1/</link>
+      <description>authors: Kaiwen Wang, Chenhao Liu, Wei Hu, Kaili Zheng, Yiming Shi
+</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47094v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato&#39;s Key and the Rank of the World Conjecture</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47086v1/</link>
+      <description>authors: Zida Liang, Wencai Ye, Wenjin Wu, Peng Jiang
+</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/30/2612-47086v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>Slower Where It Counts: Layer-Selective FlashAttention Under a Fixed Time Budget</title>
@@ -146,66 +206,6 @@
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41432v1/</guid>
       <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Distance based feature selection for microRNA-cancer classification</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41404v1/</link>
-      <description>authors: Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn, Johan de Rooij, Katharina Proksch
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41404v1/</guid>
-      <category>통계</category>
-    </item>
-    
-    <item>
-      <title>Improved Analysis of Stein Variational Gradient Descent</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41400v1/</link>
-      <description>authors: Zijian Liu, Soumyadip Ghosh, Yingdong Lu, Tomasz Nowicki
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41400v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41331v1/</link>
-      <description>authors: Yuanshuai Li, Yuping Yan, Yunqi Zhao, Jiaqi Cheng, Bingxun Guo
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41331v1/</guid>
-      <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-40806v1/</link>
-      <description>authors: Guilong Li, Qionghua Liao, Yihong Tang, Junlin He, Binyu Yang
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-40806v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39769v1/</link>
-      <description>authors: Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang
-</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39769v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39766v1/</link>
-      <description>authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang
-</description>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/24/2612-39766v1/</guid>
-      <category>NLP</category>
     </item>
     
   </channel>
