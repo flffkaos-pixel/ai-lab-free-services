@@ -5,8 +5,58 @@
     <link>https://flffkaos-pixel.github.io/ai-lab-free-services/</link>
     <description>arXiv 최신 AI 논문 한국어 한 줄 요약 — 매일 오전 9시 업데이트</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:50:25 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:52:29 +0900</lastBuildDate>
     <atom:link href="https://flffkaos-pixel.github.io/ai-lab-free-services/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>AI Agents Replacing Human Players: Application in Game Balancing</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48927v1/</link>
+      <description>authors: Carlos J. Costa, Manuela Aparicio, Joao Tiago Aparicio, Sofia Aparicio
+</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48927v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound Recognition</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48923v1/</link>
+      <description>authors: Junhao Shen, Yuxin Gao, Tang Jie, Zhenyu Luo, Wenbo Fang
+</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48923v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48915v1/</link>
+      <description>authors: Yan Zhan, Ziteng Feng, Yuxiang Xie, Zhenyu Cui, Mengkai Hou
+</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48915v1/</guid>
+      <category>AI/ML</category>
+    </item>
+    
+    <item>
+      <title>PAMPA: Photos And Multilingual Polygon Annotations</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48898v1/</link>
+      <description>authors: Noé Y. Flandre, Ananthu Aniraj, Roberto Interdonato, Hugo Riffaud de Turckheim, Sara Beery
+</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48898v1/</guid>
+      <category>CV</category>
+    </item>
+    
+    <item>
+      <title>Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds</title>
+      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48891v1/</link>
+      <description>authors: Michael Sullins
+</description>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/31/2612-48891v1/</guid>
+      <category>AI/ML</category>
+    </item>
     
     <item>
       <title>Bridging Perceptual and Analytic Dynamics via Function Alignment</title>
@@ -156,56 +206,6 @@
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
       <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41454v1/</guid>
       <category>로봇</category>
-    </item>
-    
-    <item>
-      <title>MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41428v1/</link>
-      <description>authors: Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi
-</description>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/26/2612-41428v1/</guid>
-      <category>AI/ML</category>
-    </item>
-    
-    <item>
-      <title>Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41457v1/</link>
-      <description>authors: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41457v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41456v1/</link>
-      <description>authors: Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41456v1/</guid>
-      <category>CV</category>
-    </item>
-    
-    <item>
-      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41450v1/</link>
-      <description>authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41450v1/</guid>
-      <category>NLP</category>
-    </item>
-    
-    <item>
-      <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
-      <link>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41432v1/</link>
-      <description>authors: Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan
-</description>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
-      <guid>https://flffkaos-pixel.github.io/ai-lab-free-services/2026/12/25/2612-41432v1/</guid>
-      <category>AI/ML</category>
     </item>
     
   </channel>
